@@ -1,0 +1,4 @@
+score,switch_B_km
+"CGT, Euclidean",1.5774706086987784
+"CGT, Manhattan",1.640893486245296
+"Smoothed CGT, tau = 0.3 km",1.3786254261435262
